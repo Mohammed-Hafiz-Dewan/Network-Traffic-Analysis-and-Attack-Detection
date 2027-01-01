@@ -21,11 +21,7 @@ This repository documents hands-on scenarios for identifying malicious or suspic
 
 </div>
 
-<div align="center">
-  
 > All vulnerable machines are isolated in a **Host-only** network and are used strictly for educational purposes.
-
-</div>
 
 ![Network Topology](00-Lab-Setup/Network-Topology-Diagram.png)
 
