@@ -28,3 +28,17 @@ Open Firefox and navigate to the DVWA login page on OWASP BWA:
 
 ```text
 http://192.168.140.133/dvwa/login.php
+```
+
+Log in with the default credentials (`admin`/`password`)
+
+### 1.3 Filter the **HTTP POST** Request
+
+In Wireshark, apply the display filter:
+
+```text
+http.request.method == "POST"
+```
+
+Right-click the request and select **Follow-->HTTP** Stream to view the plaintext username and password.
+
