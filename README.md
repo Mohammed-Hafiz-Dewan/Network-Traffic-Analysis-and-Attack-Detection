@@ -20,8 +20,12 @@ This repository documents hands-on scenarios for identifying malicious or suspic
 | OWASP BWA | Vulnerable Web Target | Host-only | 192.168.140.133 |
 
 </div>
+
+<div align="center">
   
-<div align="center"> > All vulnerable machines are isolated in a **Host-only** network and are used strictly for educational purposes.</div>
+> All vulnerable machines are isolated in a **Host-only** network and are used strictly for educational purposes.
+
+</div>
 
 ![Network Topology](00-Lab-Setup/Network-Topology-Diagram.png)
 
