@@ -6,7 +6,7 @@ Demonstrate how credentials transmitted over unencrypted protocols (HTTP and FTP
 
 ## 🖥️ Lab Environment
 
-<dev align="center"
+<div align="center"
 
 | Machine | Role | IP Address |
 | :--- | :--- | :--- |
@@ -14,7 +14,7 @@ Demonstrate how credentials transmitted over unencrypted protocols (HTTP and FTP
 | OWASP BWA | HTTP Target | 192.168.140.133 |
 | Metasploitable 2 | FTP Target | 192.168.140.128 |
 
-</dev
+</div
 
 ---
 
