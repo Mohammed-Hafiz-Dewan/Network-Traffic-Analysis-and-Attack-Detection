@@ -14,5 +14,3 @@
 ## Network Topology Diagram
 
 ![Network Topology Diagram](Network-Topology-Diagram.png)
-
-> All vulnerable machines are isolated in a **Host-only** network and are used strictly for educational purposes.
