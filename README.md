@@ -25,6 +25,8 @@ This repository documents hands-on scenarios for identifying malicious or suspic
 
 ![Network Topology](00-Lab-Setup/Network-Topology-Diagram.png)
 
+---
+
 ## 📚 Lab Scenarios
 
 1. [Cleartext Credential Sniffing (HTTP & FTP)](./01-Cleartext-Credential-Sniffing/README.md)
