@@ -23,7 +23,9 @@ Demonstrate how credentials transmitted over unencrypted protocols (HTTP and FTP
 ### 1.1 Start Wireshark
 On Kali Linux, start Wireshark and select the **Host-only** interface (`eth1`).
 
-![Wireshark Main Page](screenshots/)
+![Wireshark from Kali](screenshots/step1-1-wireshark-kali.png)
+
+![Wireshark Main Page](screenshots/step1-2-wireshark-main-page.png)
 
 ### 1.2 Perform an HTTP Login
 > ⚠️ **Note:** Make sure both the **Kali Linux** VM and the **OWASP BWA** VM are running and connected to the same Host-only network before performing this step.
