@@ -101,6 +101,7 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 | HTTPS | No | Encrypted with TLS |
 
 </div>
+
 ---
 
 ## 🛡️ Detection & Mitigation
