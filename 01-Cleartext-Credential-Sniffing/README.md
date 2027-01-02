@@ -1,3 +1,5 @@
+![Banner Cleartext Credential](screenshots/banner-cleartext-credentials.png)
+
 <h1 align="center">Cleartext Credential Sniffing (HTTP & FTP)</h1>
 
 ## 🎯 Objective
