@@ -62,6 +62,8 @@ Right-click the request and select **Follow-->HTTP** Stream to view the plaintex
 
 ## Step 2: Capture **FTP** Login Traffic
 
+> ⚠️ **Note:** Make sure both the **Kali Linux** VM and the **Metasploitable 2** VM are running and connected to the same Host-only network before performing this step.
+
 ### 2.1 Connect to the FTP Server
 
 From the Kali terminal:
@@ -70,7 +72,12 @@ From the Kali terminal:
 ftp 192.168.140.128
 ```
 
+![FTP Server Command](screenshots/)
+
 Log in with `msfadmin`/`msfadmin`.
+
+![FTP Server Login](screenshots/)
+
 
 ### 2.2 Filter **FTP** Traffic
 
