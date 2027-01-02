@@ -90,6 +90,8 @@ ftp
 
 ![FTP Filter](screenshots/step2-3-ftp-filter.png)
 
+Right-click the request and select **Follow-->TCP Stream** to view the plaintext username and password.
+
 ![Follow TCP Stream](screenshots/step2-4-follow-ftp-stream.png)
 
 The username and password will appear in plaintext in the **FTP** `USER` and `PASS` commands.
