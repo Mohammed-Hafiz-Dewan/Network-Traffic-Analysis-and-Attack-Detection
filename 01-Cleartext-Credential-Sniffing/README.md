@@ -88,9 +88,13 @@ In Wireshark, apply the filter:
 ftp
 ```
 
+![FTP Filter](screenshots/step2-3-ftp-filter.png)
+
+![Follow TCP Stream](screenshots/step2-4-follow-ftp-stream.png)
+
 The username and password will appear in plaintext in the **FTP** `USER` and `PASS` commands.
 
-![FTP LOGIN](screenshots/ftp-login.png)
+![User & Password](screenshots/step2-5-user-password.png)
 
 ---
 
