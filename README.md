@@ -1,7 +1,5 @@
 ![Banner Network Traffic Analysis](assets/banner-network-traffic-analysis-lab.png)
 
-<h1 align="center">Network Traffic Analysis & Attack Detection Lab</h1>
-
 A practical cybersecurity project focused on capturing, analyzing, and detecting common network attacks using **Wireshark** in a controlled **VMware Workstation Pro** home lab.
 
 ## 🎯 Objective
