@@ -72,12 +72,11 @@ From the Kali terminal:
 ftp 192.168.140.128
 ```
 
-![FTP Server Command](screenshots/)
+![FTP Server Command](screenshots/step2-1-ftp-server-command.png)
 
 Log in with `msfadmin`/`msfadmin`.
 
-![FTP Server Login](screenshots/)
-
+![FTP Server Login](screenshots/step2-2-ftp-server.png)
 
 ### 2.2 Filter **FTP** Traffic
 
