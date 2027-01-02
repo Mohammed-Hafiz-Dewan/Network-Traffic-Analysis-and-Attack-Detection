@@ -6,7 +6,7 @@ A practical cybersecurity project focused on capturing, analyzing, and detecting
 
 This repository documents hands-on scenarios for identifying malicious or suspicious traffic from normal traffic. It is designed to demonstrate skills relevant to **VAPT** and **SOC Analyst / Network Security** roles.
 
-## Lab Environment
+## 💻Lab Environment
 
 <div align="center">
   
