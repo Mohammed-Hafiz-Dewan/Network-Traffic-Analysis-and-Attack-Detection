@@ -64,6 +64,8 @@ Right-click the request and select **Follow-->HTTP** Stream to view the plaintex
 
 > ⚠️ **Note:** Make sure both the **Kali Linux** VM and the **Metasploitable 2** VM are running and connected to the same Host-only network before performing this step.
 
+> ⚠️ **Note:** Make sure Wireshark is already running and capturing on the Host-only interface (`eth1`) **before** you connect to the FTP server.
+
 ### 2.1 Connect to the FTP Server
 
 From the Kali terminal:
