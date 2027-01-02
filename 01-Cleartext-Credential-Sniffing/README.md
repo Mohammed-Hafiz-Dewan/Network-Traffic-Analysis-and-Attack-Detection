@@ -26,6 +26,8 @@ On Kali Linux, start Wireshark and select the **Host-only** interface (`eth1`).
 ![Wireshark Main Page](screenshots/)
 
 ### 1.2 Perform an HTTP Login
+> ⚠️ **Note:** Make sure both the **Kali Linux** VM and the **OWASP BWA** VM are running and connected to the same Host-only network before performing this step.
+
 Open Firefox and navigate to the DVWA login page on OWASP BWA:
 
 ```text
