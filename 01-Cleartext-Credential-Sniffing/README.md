@@ -87,3 +87,24 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 ![HTTPS-TRAFFIC](screenshots/https-traffic.png)
 
 ---
+
+🔍 Key Findings
+
+| Protocol | Credentials | Reason |
+| :--- | :--- | :--- |
+| HTTP | Yes | Transmitted in plaintext |
+| FTP | Yes | Transmitted in plaintext |
+| HTTPS | No | Encrypted with TLS |
+
+
+🛡️ Detection & Mitigation
+
+- Detection: Monitor for `USER`/`PASS` in **FTP** and `POST` requests containing credentials over **HTTP**.
+- Mitigation:
+  - Use **HTTPS (TLS)** instead of **HTTP**.
+  - Use **SFTP/FTPS** instead of **FTP**.
+  - Enforce **HTTPS** with **HSTS**.
+  - Use and **IDS/IPS** to alert on cleartext credential transmission.
+
+ 
+> ⚠️ All tests were performed in an isolated Host-only virtual lab for educational purposes only.
