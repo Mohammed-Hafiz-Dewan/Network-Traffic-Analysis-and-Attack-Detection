@@ -92,12 +92,15 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 
 ## 🔍 Key Findings
 
+<div align="center">
+
 | Protocol | Credentials | Reason |
 | :--- | :--- | :--- |
 | HTTP | Yes | Transmitted in plaintext |
 | FTP | Yes | Transmitted in plaintext |
 | HTTPS | No | Encrypted with TLS |
 
+</div>
 ---
 
 ## 🛡️ Detection & Mitigation
