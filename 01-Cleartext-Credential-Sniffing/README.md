@@ -38,7 +38,7 @@ http://192.168.140.133/dvwa/login.php
 
 Log in with the default credentials (`admin`/`password`)
 
-![DVWA Home Page](screenshots/)
+![DVWA Login Page](screenshots/step1-3-dvwa-login-page.png)
 
 ### 1.3 Filter the **HTTP POST** Request
 
@@ -48,9 +48,13 @@ In Wireshark, apply the display filter:
 http.request.method == "POST"
 ```
 
+![HTTP POST Request](screenshots/step1-4-http-post-request.png)
+
 Right-click the request and select **Follow-->HTTP** Stream to view the plaintext username and password.
 
-![HTTP POST Request](screenshots/http-login.png)
+![Follow HTTP Stream](screenshots/step1-5-follow-http-stream.png)
+
+![Username & Password](screenshots/step1-6-username-password.png)
 
 ---
 
