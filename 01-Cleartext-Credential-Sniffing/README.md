@@ -98,6 +98,7 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 | FTP | Yes | Transmitted in plaintext |
 | HTTPS | No | Encrypted with TLS |
 
+---
 
 ## 🛡️ Detection & Mitigation
 
