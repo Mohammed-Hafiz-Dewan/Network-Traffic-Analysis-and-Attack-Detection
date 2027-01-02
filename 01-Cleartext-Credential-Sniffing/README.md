@@ -56,6 +56,8 @@ Right-click the request and select **Follow-->HTTP** Stream to view the plaintex
 
 ![Username & Password](screenshots/step1-6-username-password.png)
 
+> **Observation:** The HTTP stream reveals the full request body in cleartext, including the `username`, `password`, and session cookie values. This demonstrates why sensitive login forms must always use HTTPS.
+
 ---
 
 ## Step 2: Capture **FTP** Login Traffic
