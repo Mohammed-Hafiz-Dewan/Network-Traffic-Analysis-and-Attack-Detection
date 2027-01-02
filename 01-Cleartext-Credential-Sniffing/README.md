@@ -42,3 +42,27 @@ http.request.method == "POST"
 
 Right-click the request and select **Follow-->HTTP** Stream to view the plaintext username and password.
 
+![HTTP LOGIN](screenshots/http-login.png)
+
+## Step 2: Capture **FTP** Login Traffic
+
+### 2.1 Connect to the FTP Server
+
+```bash
+ftp 192.168.140.128
+```
+
+Log in with `msfadmin`/`msfadmin`.
+
+### 2.2 Filter **FTP** Traffic
+
+In Wireshark, apply the filter:
+
+```text
+ftp
+```
+
+The username and password will appear in plaintext in the **FTP** `USER` and `PASS` commands.
+
+![FTP LOGIN](screenshots/ftp-login.png)
+
