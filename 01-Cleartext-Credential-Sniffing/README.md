@@ -1,7 +1,5 @@
 ![Banner Cleartext Credential](screenshots/banner-cleartext-credentials.png)
 
-<h1 align="center">Cleartext Credential Sniffing (HTTP & FTP)</h1>
-
 ## 🎯 Objective
 
 Demonstrate how credentials transmitted over unencrypted protocols (HTTP and FTP) can be captured and analyzed using Wireshark, and contrast this with encrypted HTTPS traffic.
