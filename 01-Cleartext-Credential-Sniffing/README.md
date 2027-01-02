@@ -90,7 +90,7 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 
 ---
 
-🔍 Key Findings
+## 🔍 Key Findings
 
 | Protocol | Credentials | Reason |
 | :--- | :--- | :--- |
@@ -99,7 +99,7 @@ Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be
 | HTTPS | No | Encrypted with TLS |
 
 
-🛡️ Detection & Mitigation
+## 🛡️ Detection & Mitigation
 
 - Detection: Monitor for `USER`/`PASS` in **FTP** and `POST` requests containing credentials over **HTTP**.
 - Mitigation:
