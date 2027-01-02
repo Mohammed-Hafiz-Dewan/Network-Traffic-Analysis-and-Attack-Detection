@@ -1,4 +1,4 @@
-# Cleartext Credential Sniffing (HTTP & FTP)
+<h1 align="center">Cleartext Credential Sniffing (HTTP & FTP)</h1>
 
 ## 🎯 Objective
 
@@ -23,6 +23,8 @@ Demonstrate how credentials transmitted over unencrypted protocols (HTTP and FTP
 ### 1.1 Start Wireshark
 On Kali Linux, start Wireshark and select the **Host-only** interface (`eth1`).
 
+![Wireshark Main Page](screenshots/)
+
 ### 1.2 Perform an HTTP Login
 Open Firefox and navigate to the DVWA login page on OWASP BWA:
 
@@ -31,6 +33,8 @@ http://192.168.140.133/dvwa/login.php
 ```
 
 Log in with the default credentials (`admin`/`password`)
+
+![DVWA Home Page](screenshots/)
 
 ### 1.3 Filter the **HTTP POST** Request
 
