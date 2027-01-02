@@ -44,6 +44,8 @@ Right-click the request and select **Follow-->HTTP** Stream to view the plaintex
 
 ![HTTP LOGIN](screenshots/http-login.png)
 
+---
+
 ## Step 2: Capture **FTP** Login Traffic
 
 ### 2.1 Connect to the FTP Server
@@ -66,3 +68,18 @@ The username and password will appear in plaintext in the **FTP** `USER` and `PA
 
 ![FTP LOGIN](screenshots/ftp-login.png)
 
+---
+
+## Step 3: Compare with **HTTPS** Traffic
+
+### 3.1 Perform an **HTTPS** Login
+
+Log in to any **HTTPS** website or an **HTTPS**-enabled application in the lab.
+
+### 3.2 Observe Encrypted Traffic
+
+Apply the filter `tls` in Wireshark. The credentials are encrypted and cannot be read in plaintext.
+
+![HTTPS-TRAFFIC](screenshots/https-traffic.png)
+
+---
