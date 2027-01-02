@@ -54,6 +54,8 @@ Right-click the request and select **Follow-->HTTP** Stream to view the plaintex
 
 ### 2.1 Connect to the FTP Server
 
+From the Kali terminal:
+
 ```bash
 ftp 192.168.140.128
 ```
