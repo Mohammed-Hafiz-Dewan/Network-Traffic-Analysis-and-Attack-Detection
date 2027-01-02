@@ -46,7 +46,7 @@ http.request.method == "POST"
 
 Right-click the request and select **Follow-->HTTP** Stream to view the plaintext username and password.
 
-![HTTP LOGIN](screenshots/http-login.png)
+![HTTP POST Request](screenshots/http-login.png)
 
 ---
 
