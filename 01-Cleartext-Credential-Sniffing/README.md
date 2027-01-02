@@ -98,6 +98,8 @@ The username and password will appear in plaintext in the **FTP** `USER` and `PA
 
 ![User & Password](screenshots/step2-5-user-password.png)
 
+> **Observation:** Both the FTP `USER` and `PASS` commands are visible in cleartext, demonstrating that FTP transmits credentials without encryption.
+
 ---
 
 ## Step 3: Compare with **HTTPS** Traffic
