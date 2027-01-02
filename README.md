@@ -8,6 +8,7 @@ This repository documents hands-on scenarios for identifying malicious or suspic
 
 ## 💻Lab Environment
 
+<div align="center">
 
 | Machine | Role | Network Mode | IP Address |
 | :--- | :--- | :--- | :--- |
@@ -16,9 +17,9 @@ This repository documents hands-on scenarios for identifying malicious or suspic
 | Metasploitable 3 | Vulnerable Target (Ubuntu) | Host-only | 192.168.140.130 |
 | OWASP BWA | Vulnerable Web Target | Host-only | 192.168.140.133 |
 
+</div>
 
 > All vulnerable machines are isolated in a **Host-only** network and are used strictly for educational purposes.
-
 
 ![Network Topology](00-Lab-Setup/Network-Topology-Diagram.png)
 
